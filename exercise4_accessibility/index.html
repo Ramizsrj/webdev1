@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>The Wondering Photographer</title>
+
+<style>
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+
+body {
+  background: #ff66b3;            
+  color: #111;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* Header */
+.site-header {
+  text-align: center;
+  padding: 20px 20px;
+  position: relative;
+}
+.divider {
+  max-width: 220px;
+  height: auto;
+}
+.cart-button {
+  position: relative;
+  top: 20px;
+  right: -180px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+.cart-button img {
+  width: 40px;
+  height: 40px;
+}
+
+/* Photo cards */
+.photo-card {
+  max-width: 620px;
+  margin: 0 auto 10px;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+.photo-card img {
+  width: 100%;
+  display: block;
+  height: auto;
+}
+.caption {
+  max-width: 620px;
+  margin: 0 auto 30px;
+  background: #f4f5f0;
+  color: #00d5d5;
+  font-size: 1.7rem;
+  font-weight: bold;
+  padding: 8px 12px;
+  margin-top: 2;
+  display: block;        /* makes caption fully separate */
+  margin-bottom: 12px;   /* space below caption */
+}
+
+.add-btn {
+  display: block;        /* make button on its own row */
+  width: fit-content;    /* button shrinks to its text */
+  background: #fff;
+  color: #111;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  margin-left: 450px;     /* optional: indent button */
+  margin-bottom: 5px;   /* optional: space below */
+}
+
+
+.add-btn:hover,
+.add-btn:focus {
+  background: #222;
+  color: #fff;
+  outline: 2px solid #fff;
+}
+
+
+/* Footer */
+.site-footer {
+  text-align: left;
+  padding: 20px;
+}
+.site-footer p {
+  font-size: 2rem;
+}
+.footer-nav {
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding-left: 70px;
+}
+.footer-nav li { margin-bottom: 0px; }
+.footer-nav a {
+  color: #0000ee;
+  text-decoration: underline;
+}
+.footer-nav a:focus,
+.footer-nav a:hover {
+  background: #fff;
+  outline: 2px solid #000;
+}
+
+/* Accessibility outline */
+:focus-visible {
+  outline: 3px solid #000;
+  outline-offset: 2px;
+}
+</style>
+
+</head>
+<body>
+
+<header class="site-header" role="banner">
+  <img src="TheDivider.png" alt="" aria-hidden="true" class="divider">
+  <button class="cart-button" aria-label="Go to checkout page">
+    <img src="shopping.svg" alt="" aria-hidden="true">
+  </button>
+</header>
+
+<main id="main" role="main">
+
+  <article class="photo-card">
+    <img src="OceanPhoto.jpg"
+         alt="Sunset view from a white cliff above calm blue ocean">
+    <p class="caption">
+      This was from a fabulous trip to the coast of Greenland with my family.
+      The water was lovely – but very cold!
+    </p>
+    <button class="add-btn" aria-label="Add Ocean Photo to basket">Add to basket</button>
+  </article>
+
+
+  <article class="photo-card">
+    <img src="BridgePhoto.jpg"
+         alt="View looking up at the red Golden Gate Bridge against blue sky">
+    <p class="caption">
+      A picture of the Golden Gate Bridge. New York! New York!
+    </p>
+    <button class="add-btn" aria-label="Add Bridge Photo to basket">Add to basket</button>
+  </article>
+  
+
+  <article class="photo-card">
+    <img src="ValleyPhoto.jpg"
+         alt="Wide river valley in Greenland with steep mountain cliffs">
+    <p class="caption">
+      Another great photo from Greenland. It's a river valley where a glacier used to be.
+    </p>
+    <button class="add-btn" aria-label="Add Valley Photo to basket">Add to basket</button>
+  </article>
+  
+
+  <article class="photo-card">
+    <img src="WaterfallPhoto.jpg"
+         alt="Tall waterfall cascading into pool surrounded by green mossy rocks">
+    <p class="caption">
+      The waterfall made such a lovely sound. I could have fallen asleep!
+    </p>
+    <button class="add-btn" aria-label="Add Waterfall Photo to basket">Add to basket</button>
+  </article>
+  
+
+</main>
+
+<footer class="site-footer" role="contentinfo">
+  <p><strong>Copyright The Wondering Photographer 2018.</strong></p>
+  <nav aria-label="Footer links">
+    <ul class="footer-nav">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">About me</a></li>
+    </ul>
+  </nav>
+</footer>
+
+</body>
+</html>

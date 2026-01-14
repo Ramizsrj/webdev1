@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>J's Gallery</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: #d6d6d6;
+        font-family: Georgia, serif;
+    }
+
+    header {
+        text-align: center;
+        padding: 20px 0 0 0;
+    }
+
+    header h1 {
+        font-size: 4rem;
+        margin: 0;
+        font-weight: bold;
+    }
+
+    nav {
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    nav a {
+        margin: 0 30px;
+        color: blue;
+        text-decoration: underline;
+        font-size: 1.1rem;
+    }
+
+    .content {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        padding: 30px;
+    }
+
+    .text {
+        width: 40%;
+        font-size: 1.05rem;
+        line-height: 1.5;
+    }
+
+    .side-img img {
+        width: 350px;
+        height: auto;
+        border: 2px solid #ccc;
+    }
+
+.gallery { 
+    margin-top: 40px;
+padding-left:250px; 
+} 
+
+.row { 
+    display: flex; 
+    width: 80%; 
+} 
+
+.row img, 
+.row video { 
+    height: 300px; 
+    width: 50%; 
+    object-fit: cover; 
+} 
+
+.row1 video { 
+    width: 60%; 
+    object-fit: cover;
+} 
+
+.row1 img { 
+    width: 40%; 
+    object-fit: cover;
+} 
+
+.row2 img:first-child { 
+    width: 30%; 
+    object-fit: cover;
+} 
+
+.row2 img:last-child { 
+    width: 70%; 
+    object-fit: cover;
+} 
+
+.row3 img:first-child { 
+    width: 70%; 
+    object-fit: cover;
+} 
+
+.row3 img:last-child { 
+    width: 30%; 
+    object-fit: cover;
+}
+
+</style>
+</head>
+<body>
+    <header>
+        <h1>J's Gallery</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Gallery</a>
+        </nav>
+    </header>
+
+    <section class="content">
+        <div class="text">
+            <p>Lorem ipsum odor amet, consectetur adipiscing elit. Praesent mollis adipiscing per id libero libero. Tempus pretium netus molestie scelerisque facilisis tristique volutpat ultricies. Nostra ligula ac pulvinar rutrum non rhoncus mauris facilisi. Quisque maximus commodo sollicitudin, montes congue imperdiet. Est malesuada vivamus vestibulum ante aenean class. Per integer aptent ullamcorper sagittis posuere dignissim morbi scelerisque. Fringilla primis sagittis lorem erat integer; vulputate nullam. Porta purus habitant id fermentum nec ex, proin mauris sem.</p>
+
+            <p>Luctus ultrices nibh lobortis tempus facilisis sit conubia taciti. Non torquent amet nibh elit ante fermentum praesent cras. Et suspendisse egestas eros erat aptent sollicitudin. Nulla tortor purus posuere auctor himenaeos malesuada. Turpis phasellus enim venenatis aliquam pellentesque senectus, id ultrices. Praesent tellus consequat phasellus cubilia mattis mauris natoque litora. Fringilla cursus montes inceptos nec venenatis platea.</p>
+        </div>
+
+        <div class="side-img">
+            <img src="COW.jpg" alt="Side Image">
+        </div>
+    </section>
+
+    <section class="gallery"> 
+        <div class="row row1">
+            <video src="video.mp4" controls></video>
+            <img src="img4598.jpg" alt="Image">
+        </div>
+        <div class="row row2">
+            <img src="img4532.jpg" alt="Image">
+            <img src="photo_2018_02_01.jpg" alt="Image">
+        </div>
+        <div class="row row3">
+            <img src="photo_2018_02_31.jpg" alt="Image">
+            <img src="johns car jpg.jpg" alt="Image">
+        </div>
+    </section>
+</body>
+</html>
